@@ -1,59 +1,91 @@
-# StudentManagementUi
+# Student Management System
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 21.2.34.
+## Assignment 1: Angular Frontend
 
-## Development server
+### Project Description
 
-To start a local development server, run:
+The Student Management System is a web application
+developed using Angular.
 
-```bash
-ng serve
-```
+It allows users to register, view, search, update
+and delete student records.
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+## Technologies Used
 
-## Code scaffolding
+- Angular
+- TypeScript
+- HTML
+- CSS
+- Angular Reactive Forms
+- Angular Routing
+- Git and GitHub
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+## Features
 
-```bash
-ng generate component component-name
-```
+1. Dashboard displaying total students
+2. Add Student
+3. View Students
+4. Search Students
+5. Edit Student
+6. Delete Student
+7. Form Validation
+8. Duplicate Email Validation
+9. Responsive User Interface
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+## Student Fields
 
-```bash
-ng generate --help
-```
+- Student ID
+- Full Name
+- Email
+- Course
+- Age
 
-## Building
+## Validation Rules
 
-To build the project run:
+- Full Name: Required, minimum 2 characters
+- Email: Required, valid format and unique
+- Course: Required
+- Age: Between 16 and 100
 
-```bash
-ng build
-```
+## How to Run
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
+1. Install Node.js and Angular CLI.
+2. Open the project in VS Code.
+3. Open the terminal.
+4. Run:
 
-## Running unit tests
+   npm install
 
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
+5. Start the application:
 
-```bash
-ng test
-```
+   ng serve
 
-## Running end-to-end tests
+6. Open:
 
-For end-to-end (e2e) testing, run:
+   http://localhost:4200
 
-```bash
-ng e2e
-```
+## Project Structure
 
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
+src/app/
+- models/
+- services/
+- components/
+  - dashboard/
+  - student-list/
+  - student-form/
+- app.routes.ts
 
-## Additional Resources
+## Data Storage
 
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+The application currently uses an in-memory array
+inside StudentService.
+
+Data is not permanently stored and may be lost
+after refreshing the browser.
+
+## Future Improvements
+
+- Spring Boot backend integration
+- MySQL database
+- REST API integration
+- Authentication and authorization

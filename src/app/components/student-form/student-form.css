@@ -1,0 +1,128 @@
+/* Student Form Container */
+.form-container {
+  max-width: 450px;
+  margin: 40px auto;
+  padding: 30px;
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  font-family: Arial, sans-serif;
+}
+
+/* Form Heading */
+h2 {
+  text-align: center;
+  color: #1e3a8a;
+  margin-bottom: 25px;
+  font-size: 26px;
+}
+
+/* Form Fields */
+.form-group {
+  margin-bottom: 20px;
+}
+
+/* Labels */
+label {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 14px;
+  font-weight: bold;
+  color: #333333;
+}
+
+/* Input Fields and Dropdown */
+input,
+select {
+  width: 100%;
+  padding: 12px;
+  font-size: 14px;
+  border: 1px solid #cccccc;
+  border-radius: 6px;
+  box-sizing: border-box;
+  background-color: #ffffff;
+}
+
+/* Input Focus Effect */
+input:focus,
+select:focus {
+  outline: none;
+  border-color: #2563eb;
+  box-shadow: 0 0 5px rgba(37, 99, 235, 0.3);
+}
+
+/* Validation Error Messages */
+small {
+  display: block;
+  margin-top: 6px;
+  color: #dc2626;
+  font-size: 12px;
+}
+
+/* Submit Button */
+.submit-btn {
+  width: 100%;
+  padding: 12px;
+  background-color: #16a34a;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+/* Submit Button Hover */
+.submit-btn:hover {
+  background-color: #15803d;
+}
+
+/* Submit Button Active */
+.submit-btn:active {
+  background-color: #166534;
+}
+
+/* Success Message */
+.success {
+  margin-top: 20px;
+  padding: 12px;
+  text-align: center;
+  color: #166534;
+  background-color: #dcfce7;
+  border: 1px solid #86efac;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+/* Responsive Design for Mobile */
+@media (max-width: 600px) {
+  .form-container {
+    margin: 20px 12px;
+    padding: 20px;
+  }
+
+  h2 {
+    font-size: 22px;
+  }
+
+  input,
+  select {
+    font-size: 16px;
+  }
+
+  .submit-btn {
+    font-size: 15px;
+  }
+}
+
+.error-message {
+  margin-top: 15px;
+  padding: 12px;
+  text-align: center;
+  color: #991b1b;
+  background-color: #fee2e2;
+  border: 1px solid #fca5a5;
+  border-radius: 6px;
+  font-size: 14px;
+}

@@ -1,0 +1,68 @@
+<div class="student-container">
+
+  <h2>Student List</h2>
+
+  <div class="top-bar">
+
+    <input
+      type="text"
+      placeholder="Search by name, email or course"
+      [(ngModel)]="searchText"
+      (input)="searchStudents()"
+    />
+
+    <a routerLink="/students/new" class="add-btn">
+      Add Student
+    </a>
+
+  </div>
+
+  <table *ngIf="students.length > 0">
+
+    <thead>
+      <tr>
+        <th>ID</th>
+        <th>Full Name</th>
+        <th>Email</th>
+        <th>Course</th>
+        <th>Age</th>
+        <th>Actions</th>
+      </tr>
+    </thead>
+
+    <tbody>
+      <tr *ngFor="let student of students">
+
+        <td>{{ student.id }}</td>
+        <td>{{ student.fullName }}</td>
+        <td>{{ student.email }}</td>
+        <td>{{ student.course }}</td>
+        <td>{{ student.age }}</td>
+
+        <td>
+          <a
+            [routerLink]="['/students/edit', student.id]"
+            class="edit-btn"
+          >
+            Edit
+          </a>
+
+          <button
+            type="button"
+            class="delete-btn"
+            (click)="deleteStudent(student.id)"
+          >
+            Delete
+          </button>
+        </td>
+
+      </tr>
+    </tbody>
+
+  </table>
+
+  <p *ngIf="students.length === 0" class="empty-message">
+    No students found.
+  </p>
+
+</div>

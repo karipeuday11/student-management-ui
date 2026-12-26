@@ -1,0 +1,109 @@
+<div class="form-container">
+  <h2>Add Student</h2>
+
+  <form [formGroup]="studentForm" (ngSubmit)="onSubmit()">
+
+    <!-- Full Name -->
+    <div class="form-group">
+      <label for="fullName">Full Name</label>
+
+      <input
+        type="text"
+        id="fullName"
+        formControlName="fullName"
+        placeholder="Enter full name"
+      />
+
+      <small
+        *ngIf="
+          studentForm.get('fullName')?.touched &&
+          studentForm.get('fullName')?.invalid
+        "
+      >
+        Full Name is required (minimum 2 characters).
+      </small>
+    </div>
+
+    <!-- Email -->
+    <div class="form-group">
+      <label for="email">Email</label>
+
+      <input
+        type="email"
+        id="email"
+        formControlName="email"
+        placeholder="Enter email address"
+      />
+
+      <small
+        *ngIf="
+          studentForm.get('email')?.touched &&
+          studentForm.get('email')?.invalid
+        "
+      >
+        Please enter a valid email address.
+      </small>
+    </div>
+
+    <!-- Course -->
+    <div class="form-group">
+      <label for="course">Course</label>
+
+      <select id="course" formControlName="course">
+        <option value="">Select Course</option>
+        <option value="Java">Java</option>
+        <option value="Python">Python</option>
+        <option value="Angular">Angular</option>
+        <option value="Data Engineering">Data Engineering</option>
+      </select>
+
+      <small
+        *ngIf="
+          studentForm.get('course')?.touched &&
+          studentForm.get('course')?.invalid
+        "
+      >
+        Please select a course.
+      </small>
+    </div>
+
+    <!-- Age -->
+    <div class="form-group">
+      <label for="age">Age</label>
+
+      <input
+        type="number"
+        id="age"
+        formControlName="age"
+        placeholder="Enter age"
+        min="16"
+        max="100"
+      />
+
+      <small
+        *ngIf="
+          studentForm.get('age')?.touched &&
+          studentForm.get('age')?.invalid
+        "
+      >
+        Age must be between 16 and 100.
+      </small>
+    </div>
+
+    <!-- Submit Button -->
+    <button type="submit" class="submit-btn">
+  {{ isEditMode ? 'Update Student' : 'Add Student' }}
+</button>
+
+  </form>
+
+  <!-- Success Message -->
+  <p class="success" *ngIf="successMessage">
+    {{ successMessage }}
+  </p>
+
+    <!-- Error Message -->
+    <p class="error" *ngIf="errorMessage">
+      {{ errorMessage }}
+    </p>
+</div>
